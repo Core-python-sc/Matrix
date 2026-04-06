@@ -1,5 +1,6 @@
 # Matrix
 Here we solve the matrix problems using core python
+# Matrix Multiplication
 🚀 **Matrix Multiplication in Python | Step-by-Step Explanation**
 
 In this video, you will learn **Matrix Multiplication** in a simple and easy way using **Python** 🐍 along with its **mathematical concept**.
